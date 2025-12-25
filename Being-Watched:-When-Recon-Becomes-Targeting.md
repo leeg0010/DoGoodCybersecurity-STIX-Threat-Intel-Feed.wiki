@@ -1,5 +1,3 @@
-# Being Watched: When Recon Becomes Targeting
-
 **December 24, 2025**
 
 During a review of my honeypot traffic I came across an anomaly I didn't expect—not an exploit campaign, not a botnet, but the sort of daily webtraffic to my honeypot that I can only dream of for this post. 
