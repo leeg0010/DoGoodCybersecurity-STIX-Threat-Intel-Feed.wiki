@@ -13,7 +13,7 @@ My home lab generates:
 - **Hundreds of thousands of attacks** — VNC scanners, database exploits, SMB probes hitting the honeypot
 - **600,000+ IDS detections** — Suricata screaming about everything
 
-I wanted to do security research but needed to guarantee my safety to do so. 
+I wanted to do security research but needed to guarantee my cyber safety while doing so. 
 
 So I built Igor. 
 
