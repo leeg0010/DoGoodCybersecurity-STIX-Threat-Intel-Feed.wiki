@@ -1,1 +1,0 @@
-Welcome to the DoGoodCybersecurity Stix & Threat Intel blog and wiki!  
